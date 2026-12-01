@@ -3,56 +3,151 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Marksync — Tarayıcı yer imlerinizi eşitleyin</title>
-  <meta name="description" content="Marksync: Chrome, Brave, Edge ve Firefox için açık kaynak yer imi eşitleme. Yedekler kendi Google Drive'ınızda." />
+  <title>Marksync — Chrome'da kaydet, Firefox'ta hazır</title>
+  <meta name="description" content="Marksync yer imlerini Chrome, Brave, Edge ve Firefox arasında eşitler. Yedekler kendi Google Drive'ında: sunucu yok, izleme yok, açık kaynak." />
+  <meta property="og:title" content="Marksync — Chrome'da kaydet, Firefox'ta hazır" />
+  <meta property="og:description" content="Tarayıcılar arası yer imi eşitleme. Veriler kendi Google Drive'ında, açık kaynak, izleme yok." />
+  <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&display=swap" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="site">
     <div class="wrap">
-      <img src="logo.svg" alt="Marksync logosu" />
-      <a class="name" href="index.html">Marksync</a>
-      <nav class="lang">
-        <a href="#" id="lang-tr" class="on">TR</a>
-        <a href="#" id="lang-en">EN</a>
+      <img src="logo.svg" alt="Marksync logosu" width="34" height="34" />
+      <a class="wordmark" href="index.html">Marksync</a>
+      <nav class="topnav">
+        <a href="privacy/" data-tr>Gizlilik</a>
+        <a href="privacy/" data-en hidden>Privacy</a>
+        <a href="https://github.com/musayazlik/marksync">GitHub</a>
+        <button type="button" class="langbtn" id="lang-toggle">EN</button>
       </nav>
     </div>
   </header>
 
-  <section class="hero wrap">
-    <img src="logo.svg" alt="" />
-    <h1 data-tr>Tarayıcılar arasında yer imi eşitleme</h1>
-    <h1 data-en hidden>Bookmark sync across browsers</h1>
-    <p class="tag" data-tr>Chrome'da eklediğiniz yer imi Firefox'ta da orada: aynı klasörde, aynı sırada. Hesap yok, sunucu yok — her şey <strong>kendi Google Drive'ınızda</strong>.</p>
-    <p class="tag" data-en hidden>Add a bookmark in Chrome and it is there in Firefox too: same folder, same position. No account, no server — everything lives in <strong>your own Google Drive</strong>.</p>
-    <div class="cta">
-      <a class="button primary" href="https://github.com/musayazlik/marksync" data-tr>GitHub'da incele</a>
-      <a class="button primary" href="https://github.com/musayazlik/marksync" data-en hidden>View on GitHub</a>
-      <a class="button" href="https://github.com/musayazlik/marksync#readme" data-tr>Kurulum kılavuzu</a>
-      <a class="button" href="https://github.com/musayazlik/marksync#readme" data-en hidden>Setup guide</a>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1 class="rise" data-tr>Chrome'da kaydet.<br />Firefox'ta hazır.</h1>
+        <h1 class="rise" data-en hidden>Save in Chrome.<br />There in Firefox.</h1>
+        <p class="lead rise d1" data-tr>Marksync, yer imlerini tarayıcılar arasında eşitler — aynı klasör, aynı sırada. Yedekler <strong>kendi Google Drive'ında</strong>: arada sunucu yok, hesap yok, izleme yok.</p>
+        <p class="lead rise d1" data-en hidden>Marksync keeps your bookmarks in step across browsers — same folder, same order. Backups live in <strong>your own Google Drive</strong>: no server in between, no account, no tracking.</p>
+        <div class="cta-row rise d2">
+          <a class="button primary" href="https://github.com/musayazlik/marksync#readme" data-tr>Kuruluma başla</a>
+          <a class="button primary" href="https://github.com/musayazlik/marksync#readme" data-en hidden>Start setup</a>
+          <a class="button ghost" href="https://github.com/musayazlik/marksync" data-tr>Kaynak kod</a>
+          <a class="button ghost" href="https://github.com/musayazlik/marksync" data-en hidden>Source code</a>
+        </div>
+        <p class="platforms rise d3"><span data-tr>Chrome · Brave · Edge · Firefox — ücretsiz, MIT lisansıyla açık kaynak</span><span data-en hidden>Chrome · Brave · Edge · Firefox — free, open source under the MIT license</span></p>
+      </div>
+
+      <div class="demo" role="img" aria-label="Animasyon: Chrome'a eklenen bir yer imi, Google Drive üzerinden Firefox'a saniyeler içinde ulaşıyor." >
+        <div class="win win-a">
+          <div class="bar"><i></i><i></i><i></i><span class="title">Chrome</span></div>
+          <div class="bm"><span class="fav" style="--fav:#24292f"></span>GitHub</div>
+          <div class="bm"><span class="fav" style="--fav:#e8b931"></span><span data-tr>Haberler</span><span data-en hidden>News</span></div>
+          <div class="bm fresh a"><span class="fav" style="--fav:#4051ea"></span><span data-tr>Tarif: fırında somon</span><span data-en hidden>Recipe: baked salmon</span></div>
+        </div>
+        <div class="lane" aria-hidden="true">
+          <span class="drive-tag" data-tr>Drive'ın</span><span class="drive-tag" data-en hidden>Your Drive</span>
+          <span class="pulse"></span>
+        </div>
+        <div class="win win-b">
+          <div class="bar"><i></i><i></i><i></i><span class="title">Firefox</span></div>
+          <div class="bm"><span class="fav" style="--fav:#24292f"></span>GitHub</div>
+          <div class="bm"><span class="fav" style="--fav:#e8b931"></span><span data-tr>Haberler</span><span data-en hidden>News</span></div>
+          <div class="bm fresh b"><span class="fav" style="--fav:#4051ea"></span><span data-tr>Tarif: fırında somon</span><span data-en hidden>Recipe: baked salmon</span><span class="check" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.2 3.2L13 5"/></svg></span></div>
+        </div>
+        <p class="demo-caption" data-tr>Yeni bir yer imi, saniyeler içinde diğer tarayıcında</p>
+        <p class="demo-caption" data-en hidden>A new bookmark, seconds later in your other browser</p>
+      </div>
     </div>
-    <p class="browsers"><span data-tr>Chrome · Brave · Edge · Firefox — ücretsiz ve açık kaynak (MIT)</span><span data-en hidden>Chrome · Brave · Edge · Firefox — free and open source (MIT)</span></p>
   </section>
 
-  <section class="cards wrap">
-    <div class="card">
-      <h3 data-tr>Kendi Drive'ınız</h3>
-      <h3 data-en hidden>Your own Drive</h3>
-      <p data-tr>Yer imleri, sizin oluşturduğunuz bir Marksync klasöründe saklanır. Marksync başka hiçbir dosyanıza bakamaz.</p>
-      <p data-en hidden>Bookmarks are stored in a Marksync folder that the app created. Marksync cannot see any other file of yours.</p>
+  <section class="path-section">
+    <div class="wrap">
+      <h2 class="section-h" data-tr>Verinin yolu — hepsi bu</h2>
+      <h2 class="section-h" data-en hidden>The path of your data — that's all of it</h2>
+      <p class="section-p measure" data-tr>Marksync'in üzerinden geçmediği bir sunucu yok, çünkü Marksync diye bir sunucu yok. Üç adım, hepsi senin kontrolünde.</p>
+      <p class="section-p measure" data-en hidden>There is no server your data passes through, because there is no Marksync server. Three steps, all under your control.</p>
+      <div class="steps">
+        <div class="step">
+          <h3 data-tr>Bir yer imi eklersin</h3>
+          <h3 data-en hidden>You add a bookmark</h3>
+          <p data-tr>Eklenti anında fark eder; sen hiçbir şey yapmazsın.</p>
+          <p data-en hidden>The extension notices right away; you do nothing.</p>
+        </div>
+        <div class="step">
+          <h3 data-tr>Drive'ına yazılır</h3>
+          <h3 data-en hidden>It lands in your Drive</h3>
+          <p data-tr>Yetki, Marksync'in kendi oluşturduğu dosyalarla sınırlı; başka dosyana dokunmaz.</p>
+          <p data-en hidden>Access is limited to files Marksync created; it never touches anything else.</p>
+        </div>
+        <div class="step">
+          <h3 data-tr>Diğer tarayıcılar alır</h3>
+          <h3 data-en hidden>Your other browsers pick it up</h3>
+          <p data-tr>Aynı klasör, aynı sırada. İstersen uçtan uca şifreleme: yalnızca senin parolanla okunur.</p>
+          <p data-en hidden>Same folder, same order. Optionally end-to-end encrypted: readable only with your passphrase.</p>
+        </div>
+      </div>
     </div>
-    <div class="card">
-      <h3 data-tr>Yapay zekâ ile sıralama</h3>
-      <h3 data-en hidden>AI sorting</h3>
-      <p data-tr>İsterseniz bir AI modeli yer imlerinizi klasörlere ayırır ve etiketler. Model seçimi sizin: kendi cihazınız, OpenRouter, Anthropic veya kendi sunucunuz.</p>
-      <p data-en hidden>Optionally, an AI model sorts bookmarks into folders and tags them. You pick the model: on-device, OpenRouter, Anthropic or your own server.</p>
+  </section>
+
+  <section class="facts-section">
+    <div class="wrap">
+      <h2 class="section-h" data-tr>Neden güvenebilirsin</h2>
+      <h2 class="section-h" data-en hidden>Why you can trust it</h2>
+      <dl class="facts">
+        <div class="fact">
+          <dt data-tr>Sunucu yok</dt>
+          <dt data-en hidden>No servers</dt>
+          <dd data-tr>Veri yalnızca cihazlarında ve Drive'ında. Kaynak kodu herkese açık: <a href="https://github.com/musayazlik/marksync">git, kendin doğrula</a>.</dd>
+          <dd data-en hidden>Data stays on your devices and your Drive. The source is public: <a href="https://github.com/musayazlik/marksync">verify it yourself</a>.</dd>
+        </div>
+        <div class="fact">
+          <dt data-tr>İzleme yok</dt>
+          <dt data-en hidden>No tracking</dt>
+          <dd data-tr>Analitik, çerez, reklam yok. Hangi sağlayıcıya bağlanırsan yalnızca o ve Google.</dd>
+          <dd data-en hidden>No analytics, no cookies, no ads. Only the provider you connect and Google.</dd>
+        </div>
+        <div class="fact">
+          <dt data-tr>Küçük yetki</dt>
+          <dt data-en hidden>Small scope</dt>
+          <dd data-tr>Google yetkisi <code>drive.file</code>: yalnızca Marksync'in oluşturduğu dosyalar. E-postan, yalnızca hangi hesap bağlı olduğunu göstermek için.</dd>
+          <dd data-en hidden>Google scope is <code>drive.file</code>: only files Marksync created. Your email is only shown to confirm which account is connected.</dd>
+        </div>
+        <div class="fact">
+          <dt data-tr>Şifrelemek istersen</dt>
+          <dt data-en hidden>Encryption if you want it</dt>
+          <dd data-tr>Uçtan uca şifreleme açıkken Drive'a yazılan dosyalar yalnızca senin parolanla okunur.</dd>
+          <dd data-en hidden>With end-to-end encryption on, files written to Drive are readable only with your passphrase.</dd>
+        </div>
+      </dl>
     </div>
-    <div class="card">
-      <h3 data-tr>Gizlilik önce</h3>
-      <h3 data-en hidden>Privacy first</h3>
-      <p data-tr>Analiz yok, izleme yok, sunucu yok. Verilerinizle ilgilenen tek taraf: siz ve Google hesabınız.</p>
-      <p data-en hidden>No analytics, no tracking, no servers. The only parties involved in your data: you and your Google account.</p>
+  </section>
+
+  <section class="ai-section">
+    <div class="wrap ai-grid">
+      <div>
+        <h2 class="section-h" data-tr>İstersen yapay zekâ dosyalasın</h2>
+        <h2 class="section-h" data-en hidden>Let AI file things, if you like</h2>
+        <p class="section-p" data-tr>Yer imlerini klasörlere ayırmak ve etiketlemek isteğe bağlı bir özellik. Modeli sen seçersin — istekler doğrudan, kendi anahtarınla gider. Yerleşik model kullanırsan veri cihazından bile çıkmaz.</p>
+        <p class="section-p" data-en hidden>Sorting bookmarks into folders and tagging them is optional. You pick the model — requests go directly, with your own key. Choose the on-device model and your data never even leaves the device.</p>
+        <p class="approve-note" data-tr>Önerilen değişiklikler, sen onaylamadan uygulanmaz.</p>
+        <p class="approve-note" data-en hidden>Suggested changes are never applied without your approval.</p>
+      </div>
+      <div>
+        <div class="providers">
+          <span class="provider" data-tr>Cihazında</span><span class="provider" data-en hidden>On your device</span>
+          <span class="provider">OpenRouter</span>
+          <span class="provider">Anthropic</span>
+          <span class="provider" data-tr>Kendi sunucun</span><span class="provider" data-en hidden>Your own server</span>
+          <span class="provider" data-tr>Claude / ChatGPT aboneliğin (MCP)</span><span class="provider" data-en hidden>Your Claude / ChatGPT plan (MCP)</span>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -61,25 +156,26 @@
       <a href="privacy/" data-tr>Gizlilik Politikası</a><a href="privacy/" data-en hidden>Privacy Policy</a>
       <a href="terms/" data-tr>Kullanım Şartları</a><a href="terms/" data-en hidden>Terms of Service</a>
       <a href="https://github.com/musayazlik/marksync">GitHub</a>
+      <span class="copy">© 2026 <span data-tr>Marksync katkıcıları</span><span data-en hidden>Marksync contributors</span> — MIT</span>
     </div>
   </footer>
 
   <script>
     var tr = document.querySelectorAll('[data-tr]');
     var en = document.querySelectorAll('[data-en]');
-    var links = { tr: document.getElementById('lang-tr'), en: document.getElementById('lang-en') };
+    var btn = document.getElementById('lang-toggle');
     function pick(lang) {
       tr.forEach(function (el) { el.hidden = lang !== 'tr'; });
       en.forEach(function (el) { el.hidden = lang !== 'en'; });
-      links.tr.classList.toggle('on', lang === 'tr');
-      links.en.classList.toggle('on', lang === 'en');
       document.documentElement.lang = lang;
+      btn.textContent = lang === 'tr' ? 'EN' : 'TR';
       try { localStorage.setItem('lang', lang); } catch (e) {}
     }
-    links.tr.addEventListener('click', function (e) { e.preventDefault(); pick('tr'); });
-    links.en.addEventListener('click', function (e) { e.preventDefault(); pick('en'); });
+    btn.addEventListener('click', function () {
+      pick(document.documentElement.lang === 'tr' ? 'en' : 'tr');
+    });
     var saved = 'tr';
-    try { saved = localStorage.getItem('lang') || (navigator.language && navigator.language.startsWith('en') ? 'en' : 'tr'); } catch (e) {}
+    try { saved = localStorage.getItem('lang') || (navigator.language && navigator.language.indexOf('en') === 0 ? 'en' : 'tr'); } catch (e) {}
     pick(saved);
   </script>
 </body>

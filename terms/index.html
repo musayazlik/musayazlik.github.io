@@ -6,78 +6,91 @@
   <title>Kullanım Şartları — Marksync</title>
   <meta name="description" content="Marksync kullanım şartları." />
   <link rel="icon" type="image/svg+xml" href="../logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&display=swap" />
   <link rel="stylesheet" href="../styles.css" />
 </head>
 <body>
   <header class="site">
     <div class="wrap">
-      <img src="../logo.svg" alt="Marksync logosu" />
-      <a class="name" href="../index.html">Marksync</a>
-      <nav class="lang"><a href="../index.html" style="text-decoration:none">← <span tr>Ana sayfa</span><span en hidden>Home</span></a></nav>
+      <img src="../logo.svg" alt="Marksync logosu" width="34" height="34" />
+      <a class="wordmark" href="../index.html">Marksync</a>
+      <nav class="topnav">
+        <a href="../index.html" data-tr>Ana sayfa</a>
+        <a href="../index.html" data-en hidden>Home</a>
+        <a href="https://github.com/musayazlik/marksync">GitHub</a>
+        <button type="button" class="langbtn" id="lang-toggle">EN</button>
+      </nav>
     </div>
   </header>
 
   <main class="doc wrap">
-    <h1 tr>Kullanım Şartları</h1>
-    <h1 en hidden>Terms of Service</h1>
-    <p class="updated"><span tr>Son güncelleme:</span><span en hidden>Last updated:</span> 1 Aralık 2026 / December 1, 2026</p>
+    <h1 data-tr>Kullanım Şartları</h1>
+    <h1 data-en hidden>Terms of Service</h1>
+    <p class="updated"><span data-tr>Son güncelleme:</span><span data-en hidden>Last updated:</span> 1 Aralık 2026 / December 1, 2026</p>
 
-    <p tr>Marksync'i kullanarak aşağıdaki şartları kabul etmiş olursunuz.</p>
-    <p en hidden>By using Marksync you agree to the terms below.</p>
+    <p data-tr>Marksync'i kullanarak aşağıdaki şartları kabul etmiş olursunuz.</p>
+    <p data-en hidden>By using Marksync you agree to the terms below.</p>
 
-    <h2 tr>1. Yazılım ve lisans</h2>
-    <h2 en hidden>1. Software and license</h2>
-    <p tr>Marksync, MIT lisansıyla yayımlanan açık kaynak bir yazılımdır. Kaynak kodu <a href="https://github.com/musayazlik/marksync">GitHub</a>'da herkesin erişimine açıktır. Yazılımı MIT lisansının koşullarına uygun olarak ücretsiz kullanabilir, inceleyebilir ve değiştirebilirsiniz.</p>
-    <p en hidden>Marksync is open-source software released under the MIT license. The source code is publicly available on <a href="https://github.com/musayazlik/marksync">GitHub</a>. You may use, inspect and modify it free of charge under the terms of the MIT license.</p>
+    <h2 data-tr>1. Yazılım ve lisans</h2>
+    <h2 data-en hidden>1. Software and license</h2>
+    <p data-tr>Marksync, MIT lisansıyla yayımlanan açık kaynak bir yazılımdır. Kaynak kodu <a href="https://github.com/musayazlik/marksync">GitHub</a>'da herkesin erişimine açıktır. Yazılımı MIT lisansının koşullarına uygun olarak ücretsiz kullanabilir, inceleyebilir ve değiştirebilirsiniz.</p>
+    <p data-en hidden>Marksync is open-source software released under the MIT license. The source code is publicly available on <a href="https://github.com/musayazlik/marksync">GitHub</a>. You may use, inspect and modify it free of charge under the terms of the MIT license.</p>
 
-    <h2 tr>2. Google hesabınız ve Drive'ınız</h2>
-    <h2 en hidden>2. Your Google account and Drive</h2>
-    <p tr>Eşitleme, verilerinizin kendi Google Drive alanınızda saklanmasıyla çalışır. Google Drive kullanımınız, Google'ın kendi hizmet şartlarına tabidir. Marksync, yalnızca kendi oluşturduğu <code>Marksync</code> klasörüyle çalışır.</p>
-    <p en hidden>Syncing works by storing your data in your own Google Drive. Your use of Google Drive remains subject to Google's own terms of service. Marksync only works with the <code>Marksync</code> folder it creates.</p>
+    <h2 data-tr>2. Google hesabınız ve Drive'ınız</h2>
+    <h2 data-en hidden>2. Your Google account and Drive</h2>
+    <p data-tr>Eşitleme, verilerinizin kendi Google Drive alanınızda saklanmasıyla çalışır. Google Drive kullanımınız, Google'ın kendi hizmet şartlarına tabidir. Marksync, yalnızca kendi oluşturduğu <code>Marksync</code> klasörüyle çalışır.</p>
+    <p data-en hidden>Syncing works by storing your data in your own Google Drive. Your use of Google Drive remains subject to Google's own terms of service. Marksync only works with the <code>Marksync</code> folder it creates.</p>
 
-    <h2 tr>3. Sorumluluk ve yedekler</h2>
-    <h2 en hidden>3. Responsibility and backups</h2>
-    <p tr>Marksync "olduğu gibi" sunulur; hiçbir garanti vermez. Yer imlerinizin düzenli yedeğini almanız önerilir: Marksync'deki geçmiş özelliği eski yedeklere dönmeyi sağlar, ancak cihazınızda veya Drive'ınızda oluşabilecek veri kaybından siz sorumlusunuz. Yazılımın kullanımından doğabilecek zararlardan Marksync'in geliştiricileri sorumlu tutulamaz (MIT lisansının ilgili hükümleri uygulanır).</p>
-    <p en hidden>Marksync is provided "as is", without warranty of any kind. You are encouraged to keep regular backups of your bookmarks: the history feature in Marksync lets you return to older backups, but you remain responsible for any data loss on your devices or in your Drive. To the extent permitted by law, the Marksync contributors are not liable for damages arising from use of the software (see the applicable MIT license terms).</p>
+    <h2 data-tr>3. Sorumluluk ve yedekler</h2>
+    <h2 data-en hidden>3. Responsibility and backups</h2>
+    <p data-tr>Marksync "olduğu gibi" sunulur; hiçbir garanti vermez. Yer imlerinizin düzenli yedeğini almanız önerilir: Marksync'deki geçmiş özelliği eski yedeklere dönmeyi sağlar, ancak cihazınızda veya Drive'ınızda oluşabilecek veri kaybından siz sorumlusunuz. Yazılımın kullanımından doğabilecek zararlardan Marksync'in geliştiricileri sorumlu tutulamaz (MIT lisansının ilgili hükümleri uygulanır).</p>
+    <p data-en hidden>Marksync is provided "as is", without warranty of any kind. You are encouraged to keep regular backups of your bookmarks: the history feature in Marksync lets you return to older backups, but you remain responsible for any data loss on your devices or in your Drive. To the extent permitted by law, the Marksync contributors are not liable for damages arising from use of the software (see the applicable MIT license terms).</p>
 
-    <h2 tr>4. Kullanım kuralları</h2>
-    <h2 en hidden>4. Acceptable use</h2>
-    <p tr>Marksync'i yasa dışı içerikleri saklamak veya paylaşmak için kullanamazsınız; Google'ın hizmet şartlarını ihlal edecek hiçbir eylemde bulunamazsınız.</p>
-    <p en hidden>You may not use Marksync to store or share unlawful content, or act in any way that violates Google's terms of service.</p>
+    <h2 data-tr>4. Kullanım kuralları</h2>
+    <h2 data-en hidden>4. Acceptable use</h2>
+    <p data-tr>Marksync'i yasa dışı içerikleri saklamak veya paylaşmak için kullanamazsınız; Google'ın hizmet şartlarını ihlal edecek hiçbir eylemde bulunamazsınız.</p>
+    <p data-en hidden>You may not use Marksync to store or share unlawful content, or act in any way that violates Google's terms of service.</p>
 
-    <h2 tr>5. Değişiklikler</h2>
-    <h2 en hidden>5. Changes</h2>
-    <p tr>Bu şartlar zaman zaman güncellenebilir; güncel sürüm her zaman bu sayfada yayımlanır. Yazılım ücretsiz ve açık kaynak olduğu için bu sayfada geçerliliğini yitirmiş bir sürümü kullanıyor olmanız bile kaynak koddaki lisans metniyle korunursunuz.</p>
-    <p en hidden>These terms may be updated from time to time; the current version is always published on this page. Because the software is free and open source, you remain protected by the license text in the source code even if you rely on an outdated version of this page.</p>
+    <h2 data-tr>5. Değişiklikler</h2>
+    <h2 data-en hidden>5. Changes</h2>
+    <p data-tr>Bu şartlar zaman zaman güncellenebilir; güncel sürüm her zaman bu sayfada yayımlanır. Yazılım ücretsiz ve açık kaynak olduğu için bu sayfada geçerliliğini yitirmiş bir sürümü kullanıyor olmanız bile kaynak koddaki lisans metniyle korunursunuz.</p>
+    <p data-en hidden>These terms may be updated from time to time; the current version is always published on this page. Because the software is free and open source, you remain protected by the license text in the source code even if you rely on an outdated version of this page.</p>
 
-    <h2 tr>6. İletişim</h2>
-    <h2 en hidden>6. Contact</h2>
-    <p tr>Sorularınız için: <a href="https://github.com/musayazlik/marksync/issues">GitHub sorun kayıtları</a>.</p>
-    <p en hidden>Questions? Open an issue at <a href="https://github.com/musayazlik/marksync/issues">GitHub issues</a>.</p>
+    <h2 data-tr>6. İletişim</h2>
+    <h2 data-en hidden>6. Contact</h2>
+    <p data-tr>Sorularınız için: <a href="https://github.com/musayazlik/marksync/issues">GitHub sorun kayıtları</a>.</p>
+    <p data-en hidden>Questions? Open an issue at <a href="https://github.com/musayazlik/marksync/issues">GitHub issues</a>.</p>
 
     <hr class="lang" />
-    <p class="updated"><span tr>Bu şartlar Türkçe ve İngilizce hazırlanmıştır; anlam farkı çıkması hâlinde İngilizce metin esas alınır.</span><span en hidden>These terms are provided in Turkish and English; in case of discrepancy, the English text prevails.</span></p>
+    <p class="updated"><span data-tr>Bu şartlar Türkçe ve İngilizce hazırlanmıştır; anlam farkı çıkması hâlinde İngilizce metin esas alınır.</span><span data-en hidden>These terms are provided in Turkish and English; in case of discrepancy, the English text prevails.</span></p>
   </main>
 
   <footer class="site">
     <div class="wrap">
-      <a href="../index.html" tr>Ana sayfa</a><a href="../index.html" en hidden>Home</a>
-      <a href="../privacy/" tr>Gizlilik Politikası</a><a href="../privacy/" en hidden>Privacy Policy</a>
+      <a href="../index.html" data-tr>Ana sayfa</a><a href="../index.html" data-en hidden>Home</a>
+      <a href="../privacy/" data-tr>Gizlilik Politikası</a><a href="../privacy/" data-en hidden>Privacy Policy</a>
       <a href="https://github.com/musayazlik/marksync">GitHub</a>
     </div>
   </footer>
 
   <script>
-    var tr = document.querySelectorAll('[tr]');
-    var en = document.querySelectorAll('[en]');
+    var tr = document.querySelectorAll('[data-tr]');
+    var en = document.querySelectorAll('[data-en]');
+    var btn = document.getElementById('lang-toggle');
     function pick(lang) {
       tr.forEach(function (el) { el.hidden = lang !== 'tr'; });
       en.forEach(function (el) { el.hidden = lang !== 'en'; });
       document.documentElement.lang = lang;
+      btn.textContent = lang === 'tr' ? 'EN' : 'TR';
       try { localStorage.setItem('lang', lang); } catch (e) {}
     }
+    btn.addEventListener('click', function () {
+      pick(document.documentElement.lang === 'tr' ? 'en' : 'tr');
+    });
     var saved = 'tr';
-    try { saved = localStorage.getItem('lang') || (navigator.language && navigator.language.startsWith('en') ? 'en' : 'tr'); } catch (e) {}
+    try { saved = localStorage.getItem('lang') || (navigator.language && navigator.language.indexOf('en') === 0 ? 'en' : 'tr'); } catch (e) {}
     pick(saved);
   </script>
 </body>
