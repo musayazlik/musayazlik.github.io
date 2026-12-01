@@ -1,0 +1,77 @@
+:root {
+  --brand: #4051ea;
+  --brand-light: #a5abfa;
+  --ink: #1a1c2e;
+  --muted: #5b5e73;
+  --bg: #ffffff;
+  --panel: #f3f4fb;
+  --border: #e2e4f0;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+
+header.site {
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+}
+
+header.site .wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+header.site img { width: 36px; height: 36px; }
+header.site .name { font-size: 1.15rem; font-weight: 700; color: var(--ink); text-decoration: none; }
+header.site .lang { margin-left: auto; font-size: 0.9rem; }
+header.site .lang a { color: var(--muted); text-decoration: none; padding: 2px 8px; border-radius: 6px; }
+header.site .lang a.on { color: var(--brand); font-weight: 600; }
+
+.hero { text-align: center; padding: 56px 0 32px; }
+.hero img { width: 88px; height: 88px; }
+.hero h1 { margin: 14px 0 6px; font-size: 2.1rem; }
+.hero p.tag { margin: 0 auto; max-width: 560px; color: var(--muted); font-size: 1.08rem; }
+.hero .cta { margin-top: 22px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+a.button {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 600;
+  background: var(--bg);
+}
+a.button.primary { background: var(--brand); border-color: var(--brand); color: #fff; }
+a.button:hover { filter: brightness(0.97); }
+
+.browsers { margin-top: 14px; color: var(--muted); font-size: 0.92rem; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; padding: 24px 0 40px; }
+.card { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; }
+.card h3 { margin: 0 0 8px; font-size: 1.02rem; color: var(--brand); }
+.card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+main.doc { padding: 40px 0 56px; max-width: 760px; }
+main.doc h1 { font-size: 1.7rem; }
+main.doc h2 { font-size: 1.15rem; margin-top: 32px; }
+main.doc p, main.doc li { color: var(--ink); }
+main.doc .updated { color: var(--muted); font-size: 0.9rem; }
+main.doc hr.lang { border: none; border-top: 2px solid var(--border); margin: 40px 0; }
+
+footer.site { border-top: 1px solid var(--border); background: var(--panel); }
+footer.site .wrap { padding: 20px; display: flex; gap: 18px; flex-wrap: wrap; color: var(--muted); font-size: 0.9rem; }
+footer.site a { color: var(--muted); }

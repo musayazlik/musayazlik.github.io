@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Marksync — Tarayıcı yer imlerinizi eşitleyin</title>
+  <meta name="description" content="Marksync: Chrome, Brave, Edge ve Firefox için açık kaynak yer imi eşitleme. Yedekler kendi Google Drive'ınızda." />
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <img src="logo.svg" alt="Marksync logosu" />
+      <a class="name" href="index.html">Marksync</a>
+      <nav class="lang">
+        <a href="#" id="lang-tr" class="on">TR</a>
+        <a href="#" id="lang-en">EN</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero wrap">
+    <img src="logo.svg" alt="" />
+    <h1 data-tr>Tarayıcılar arasında yer imi eşitleme</h1>
+    <h1 data-en hidden>Bookmark sync across browsers</h1>
+    <p class="tag" data-tr>Chrome'da eklediğiniz yer imi Firefox'ta da orada: aynı klasörde, aynı sırada. Hesap yok, sunucu yok — her şey <strong>kendi Google Drive'ınızda</strong>.</p>
+    <p class="tag" data-en hidden>Add a bookmark in Chrome and it is there in Firefox too: same folder, same position. No account, no server — everything lives in <strong>your own Google Drive</strong>.</p>
+    <div class="cta">
+      <a class="button primary" href="https://github.com/musayazlik/marksync" data-tr>GitHub'da incele</a>
+      <a class="button primary" href="https://github.com/musayazlik/marksync" data-en hidden>View on GitHub</a>
+      <a class="button" href="https://github.com/musayazlik/marksync#readme" data-tr>Kurulum kılavuzu</a>
+      <a class="button" href="https://github.com/musayazlik/marksync#readme" data-en hidden>Setup guide</a>
+    </div>
+    <p class="browsers"><span data-tr>Chrome · Brave · Edge · Firefox — ücretsiz ve açık kaynak (MIT)</span><span data-en hidden>Chrome · Brave · Edge · Firefox — free and open source (MIT)</span></p>
+  </section>
+
+  <section class="cards wrap">
+    <div class="card">
+      <h3 data-tr>Kendi Drive'ınız</h3>
+      <h3 data-en hidden>Your own Drive</h3>
+      <p data-tr>Yer imleri, sizin oluşturduğunuz bir Marksync klasöründe saklanır. Marksync başka hiçbir dosyanıza bakamaz.</p>
+      <p data-en hidden>Bookmarks are stored in a Marksync folder that the app created. Marksync cannot see any other file of yours.</p>
+    </div>
+    <div class="card">
+      <h3 data-tr>Yapay zekâ ile sıralama</h3>
+      <h3 data-en hidden>AI sorting</h3>
+      <p data-tr>Isterseniz bir AI modeli yer imlerinizi klasörlere ayırır ve etiketler. Model seçimi sizin: kendi cihazınız, OpenRouter, Anthropic veya kendi sunucunuz.</p>
+      <p data-en hidden>Optionally, an AI model sorts bookmarks into folders and tags them. You pick the model: on-device, OpenRouter, Anthropic or your own server.</p>
+    </div>
+    <div class="card">
+      <h3 data-tr>Gizlilik önce</h3>
+      <h3 data-en hidden>Privacy first</h3>
+      <p data-tr>Analiz yok, izleme yok, sunucu yok. Verilerinizle ilgilenen tek taraf: siz ve Google hesabınız.</p>
+      <p data-en hidden>No analytics, no tracking, no servers. The only parties involved in your data: you and your Google account.</p>
+    </div>
+  </section>
+
+  <footer class="site">
+    <div class="wrap">
+      <a href="privacy/" data-tr>Gizlilik Politikası</a><a href="privacy/" data-en hidden>Privacy Policy</a>
+      <a href="terms/" data-tr>Kullanım Şartları</a><a href="terms/" data-en hidden>Terms of Service</a>
+      <a href="https://github.com/musayazlik/marksync">GitHub</a>
+    </div>
+  </footer>
+
+  <script>
+    var tr = document.querySelectorAll('[data-tr]');
+    var en = document.querySelectorAll('[data-en]');
+    var links = { tr: document.getElementById('lang-tr'), en: document.getElementById('lang-en') };
+    function pick(lang) {
+      tr.forEach(function (el) { el.hidden = lang !== 'tr'; });
+      en.forEach(function (el) { el.hidden = lang !== 'en'; });
+      links.tr.classList.toggle('on', lang === 'tr');
+      links.en.classList.toggle('on', lang === 'en');
+      document.documentElement.lang = lang;
+      try { localStorage.setItem('lang', lang); } catch (e) {}
+    }
+    links.tr.addEventListener('click', function (e) { e.preventDefault(); pick('tr'); });
+    links.en.addEventListener('click', function (e) { e.preventDefault(); pick('en'); });
+    var saved = 'tr';
+    try { saved = localStorage.getItem('lang') || (navigator.language && navigator.language.startsWith('en') ? 'en' : 'tr'); } catch (e) {}
+    pick(saved);
+  </script>
+</body>
+</html>

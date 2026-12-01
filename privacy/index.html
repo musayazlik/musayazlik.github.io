@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gizlilik Politikası — Marksync</title>
+  <meta name="description" content="Marksync gizlilik politikası: verileriniz nerede tutulur, kiminle paylaşılır." />
+  <link rel="icon" type="image/svg+xml" href="../logo.svg" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <img src="../logo.svg" alt="Marksync logosu" />
+      <a class="name" href="../index.html">Marksync</a>
+      <nav class="lang"><a href="../index.html" style="text-decoration:none">← <span tr>Ana sayfa</span><span en hidden>Home</span></a></nav>
+    </div>
+  </header>
+
+  <main class="doc wrap">
+    <h1 tr>Gizlilik Politikası</h1>
+    <h1 en hidden>Privacy Policy</h1>
+    <p class="updated"><span tr>Son güncelleme:</span><span en hidden>Last updated:</span> 1 Aralık 2026 / December 1, 2026</p>
+
+    <h2 tr>Marksync nedir?</h2>
+    <h2 en hidden>What is Marksync?</h2>
+    <p tr>Marksync, tarayıcılar (Chrome, Brave, Edge, Firefox) arasında yer imlerinizi eşitleyen açık kaynak bir tarayıcı eklentisidir. Sunucumuz yoktur; tüm verileriniz <strong>kendi Google Drive alanınızda</strong>, uygulamanın oluşturduğu <code>Marksync</code> klasöründe saklanır.</p>
+    <p en hidden>Marksync is an open-source browser extension that syncs your bookmarks across browsers (Chrome, Brave, Edge, Firefox). We run no servers; all of your data is stored <strong>in your own Google Drive</strong>, inside a <code>Marksync</code> folder that the app creates.</p>
+
+    <h2 tr>Hangi verilere erişir?</h2>
+    <h2 en hidden>What data does Marksync access?</h2>
+    <ul tr>
+      <li><strong>Google Drive (<code>drive.file</code> yetkisi):</strong> yalnızca Marksync'in kendi oluşturduğu dosyalara (yer imi kütüphanesi, yedekler, ayarlar) erişir. Drive'ınızdaki diğer dosyaları göremez veya değiştiremez.</li>
+      <li><strong>E-posta adresi ve temel profil (<code>openid</code>, <code>userinfo.email</code>):</strong> yalnızca hangi Google hesabıyla bağlı olduğunuzu Ayarlar'da göstermek için kullanılır.</li>
+      <li><strong>Yer imleri:</strong> eşitleme için başlık, adres ve klasör yapısı okunur ve Drive'ınızdaki Marksync klasörüne yazılır.</li>
+    </ul>
+    <ul en hidden>
+      <li><strong>Google Drive (<code>drive.file</code> scope):</strong> access is limited to files Marksync itself created (bookmark library, backups, settings). It cannot see or change any other file in your Drive.</li>
+      <li><strong>Email address and basic profile (<code>openid</code>, <code>userinfo.email</code>):</strong> used only to show which Google account is connected, in Settings.</li>
+      <li><strong>Bookmarks:</strong> titles, URLs and folder structure are read for syncing and written to the Marksync folder in your own Drive.</li>
+    </ul>
+
+    <h2 tr>Veriler nereye gider?</h2>
+    <h2 en hidden>Where does data go?</h2>
+    <ul tr>
+      <li><strong>Google:</strong> yer imi verileriniz Google Drive hesabınızda saklanır ve Google'ın kendi politikalarına tabidir.</li>
+      <li><strong>Başka hiçbir yere.</strong> Marksync'in sunucusu, analitiği, reklamı veya izleme çerezi yoktur. Cihazınız ile Google arasında iletişim dışında veri akışı olmaz.</li>
+    </ul>
+    <ul en hidden>
+      <li><strong>Google:</strong> your bookmark data is stored in your own Google Drive and is subject to Google's own policies.</li>
+      <li><strong>Nowhere else.</strong> Marksync has no servers, analytics, ads or tracking cookies. Apart from your device talking to Google, no data flows anywhere.</li>
+    </ul>
+
+    <h2 tr>Yapay zekâ özellikleri hakkında</h2>
+    <h2 en hidden>About the AI features</h2>
+    <p tr>Marksync'te isteğe bağlı AI sıralama bulunur. Bu özelliği kullanursanız, yer imi başlıkları, adresleri ve klasör adları <strong>sizin seçtiğiniz</strong> AI sağlayıcısına gönderilir: cihazınızda yerleşik model (veriler cihazdan çıkmaz), OpenRouter, Anthropic ya da kendiniz belirlediğiniz bir servis. Bu servislerle aramızda aracı sunucu yoktur; istekler kendi anahtarınızla doğrudan giderek gelir. Alternatif olarak, yer imlerini Claude veya ChatGPT gibi bir yardımcı uygulama üzerinden kendi aboneliğinizle sıralayabilirsiniz; bu durumda işlem sizin makinenizdeki Marksync MCP sunucusu ve kullandığınız uygulama arasında gerçekleşir ve önerilen değişiklikler siz onaylamadan uygulanmaz.</p>
+    <p en hidden>Marksync offers optional AI sorting. If you use it, bookmark titles, URLs and folder names are sent to the AI provider <strong>you choose</strong>: the on-device model (nothing leaves your device), OpenRouter, Anthropic, or a custom endpoint you configure. There is no server of ours in between; requests go directly, with your own API key. Alternatively, you can sort bookmarks through an assistant app such as Claude or ChatGPT using your own subscription; in that case the work happens between the Marksync MCP server on your machine and the app you connected, and proposed changes are never applied without your approval.</p>
+
+    <h2 tr>Verilerinizi silme</h2>
+    <h2 en hidden>Deleting your data</h2>
+    <p tr>Eşitlemeyi kapattığınızda ve eklentiyi kaldırdığınızda, cihazınızdaki Marksync verileri silinir. Drive'ınızda kalanları silmek için Google Drive'ınızda <code>Marksync</code> klasörünü silmeniz yeterlidir. Ek olarak, Ayarlar'dan isteğe bağlı uçtan uca şifreleme açabilirsiniz; bu durumda Drive'a yazılan dosyalar yalnızca sizin belirlediğiniz parola ile okunabilir.</p>
+    <p en hidden>When you turn syncing off and uninstall the extension, Marksync's data on your device is removed. To delete what remains in your Drive, simply delete the <code>Marksync</code> folder in Google Drive. You can also enable optional end-to-end encryption in Settings; files written to Drive can then only be read with the passphrase you chose.</p>
+
+    <h2 tr>İletişim</h2>
+    <h2 en hidden>Contact</h2>
+    <p tr>Sorularınız için: <a href="https://github.com/musayazlik/marksync/issues">GitHub sorun kayıtları</a>.</p>
+    <p en hidden>Questions? Open an issue at <a href="https://github.com/musayazlik/marksync/issues">GitHub issues</a>.</p>
+
+    <hr class="lang" />
+    <p class="updated"><span tr>Bu politika Türkçe ve İngilizce hazırlanmıştır; anlam farkı çıkması hâlinde İngilizce metin esas alınır.</span><span en hidden>This policy is provided in Turkish and English; in case of discrepancy, the English text prevails.</span></p>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <a href="../index.html" tr>Ana sayfa</a><a href="../index.html" en hidden>Home</a>
+      <a href="../terms/" tr>Kullanım Şartları</a><a href="../terms/" en hidden>Terms of Service</a>
+      <a href="https://github.com/musayazlik/marksync">GitHub</a>
+    </div>
+  </footer>
+
+  <script>
+    var tr = document.querySelectorAll('[tr]');
+    var en = document.querySelectorAll('[en]');
+    function pick(lang) {
+      tr.forEach(function (el) { el.hidden = lang !== 'tr'; });
+      en.forEach(function (el) { el.hidden = lang !== 'en'; });
+      document.documentElement.lang = lang;
+      try { localStorage.setItem('lang', lang); } catch (e) {}
+    }
+    var saved = 'tr';
+    try { saved = localStorage.getItem('lang') || (navigator.language && navigator.language.startsWith('en') ? 'en' : 'tr'); } catch (e) {}
+    pick(saved);
+  </script>
+</body>
+</html>
